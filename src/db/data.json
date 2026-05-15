@@ -1,0 +1,44 @@
+{
+  "days": [
+    {
+      "id": "1",
+      "day": 1
+    },
+    {
+      "id": "2",
+      "day": 2
+    },
+    {
+      "id": "3",
+      "day": 3
+    },
+    {
+      "day": 4,
+      "id": "uPXDQpDlhRA"
+    }
+  ],
+  "words": [
+    {
+      "id": "2",
+      "day": 1,
+      "jpn": "林檎",
+      "kor": "사과",
+      "isDone": true
+    },
+    {
+      "id": "3",
+      "day": 2,
+      "jpn": "車",
+      "kor": "자동차",
+      "isDone": false
+    },
+    {
+      "day": 4,
+      "jpn": "さる",
+      "kor": "원숭이",
+      "isDone": false,
+      "id": "C3u0SqZd_bE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
